@@ -22,7 +22,7 @@ import {
 } from "./Icons";
 
 const URL_TOTEM_FACIAL =
-  import.meta.env.VITE_TOTEM_URL || "https://reconhecimento-facial-presensee.vercel.app";
+  import.meta.env.VITE_TOTEM_URL || "https://reconhecimento.presensee.com.br/";
 
 function IconEscola() {
   return (
